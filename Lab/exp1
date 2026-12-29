@@ -1,1 +1,22 @@
+#include <stdio.h>
+#include <stdlib.h>
 
+int main(void)
+{
+    printf("=== 1. System Information (uname -a) ===\n");
+    system("uname -a");
+
+    printf("\n=== 2. Current User (whoami) ===\n");
+    system("whoami");
+
+    printf("\n=== 3. System Uptime (uptime) ===\n");
+    system("uptime");
+
+    printf("\n=== 4. Disk Space Usage (df -h) ===\n");
+    system("df -h");
+
+    printf("\n=== 5. Memory Usage (free -h) ===\n");
+    system("free -h");
+
+    return 0;
+}
