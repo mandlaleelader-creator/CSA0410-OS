@@ -1,0 +1,6 @@
+#!/bin/bash
+echo "=== SYSTEM REPORT: $(hostname) ==="
+echo "Date:   $(date)"
+echo "User:   $(whoami)"
+echo "Kernel: $(uname -sr)"
+echo "U
